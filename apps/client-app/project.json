@@ -58,8 +58,9 @@
         }
       },
       "defaultConfiguration": "development",
+      "dependsOn": ["gateway:serve"],
       "options": {
-        "port": 3000
+        "proxyConfig": "apps/dashboard-app/proxy.conf.json"
       }
     },
     "extract-i18n": {

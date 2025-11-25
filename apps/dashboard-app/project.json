@@ -57,7 +57,11 @@
           "buildTarget": "dashboard-app:build:development"
         }
       },
-      "defaultConfiguration": "development"
+      "defaultConfiguration": "development",
+      "dependsOn": ["gateway:serve"],
+      "options": {
+        "proxyConfig": "apps/dashboard-app/proxy.conf.json"
+      }
     },
     "extract-i18n": {
       "executor": "@angular/build:extract-i18n",
